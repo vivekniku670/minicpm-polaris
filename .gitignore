@@ -1,0 +1,11 @@
+build/
+*.o
+*.so
+*.a
+*.gguf
+*.bin
+*.spv
+bench/results/*.json
+__pycache__/
+.vscode/
+.idea/
